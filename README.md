@@ -6,6 +6,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0001-two-sum) |
 | [0138-copy-list-with-random-pointer](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0141-linked-list-cycle) |
@@ -146,6 +147,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0039-combination-sum) |
 | [0053-maximum-subarray](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0053-maximum-subarray) |
