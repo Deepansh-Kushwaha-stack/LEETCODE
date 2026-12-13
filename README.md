@@ -13,6 +13,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [1189-maximum-number-of-balloons](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/1189-maximum-number-of-balloons) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -136,6 +137,7 @@
 | [0002-add-two-numbers](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0009-palindrome-number) |
 | [0204-count-primes](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0628-maximum-product-of-three-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -155,6 +157,7 @@
 | [0204-count-primes](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0303-range-sum-query-immutable) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
@@ -243,6 +246,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0300-longest-increasing-subsequence) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 ## Trie
@@ -278,6 +282,7 @@
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0628-maximum-product-of-three-numbers) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
@@ -314,4 +319,8 @@
 |  |
 | ------- |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Deepansh-Kushwaha-stack/LEETCODE/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
